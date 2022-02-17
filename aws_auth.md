@@ -10,3 +10,6 @@
 
   ![image](https://user-images.githubusercontent.com/278908/154567915-7ddab85e-abbf-4236-a6c2-475a2ef49237.png)
 
+* Paste the key into the "Secret Code #X" field in the Garmin Connect Mobile settings for `2FA Code`
+
+  ![image](https://user-images.githubusercontent.com/278908/154567020-c58bfba4-20d2-4521-9057-bed52f8e4752.png)
