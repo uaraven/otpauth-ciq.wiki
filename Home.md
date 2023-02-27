@@ -8,11 +8,12 @@ To add an MFA code, open Connect IQ app, find 2FA Codes application and open "Se
 You can enable any of 10 accounts. For each enabled account enter its name and a secret code. You can also change the number of digits in the generated code and the time during which the code is active. Most authentication services use 6 digits and 30 seconds.
 
 In the image below the parameters for one account are displayed on a darker background.
-<img src="https://user-images.githubusercontent.com/278908/221690783-e08d65a0-e28c-4be7-b510-fc0c200fcb87.png" width="414" height="864"/>
 
+<img src="https://user-images.githubusercontent.com/278908/221691921-16605436-cbce-49e8-a5eb-efe03f854c4a.png" width="414" height="864"/>
 
-# Configuring 2FA  
+### Configuring 2FA  
 
-[Google Authenticator](google_authenticator)
+This section explains how to configure 2FA Codes for use with
 
-[AWS](aws_auth)
+- [Google Account](google_authenticator)
+- [AWS](aws_auth)
