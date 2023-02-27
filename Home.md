@@ -2,6 +2,9 @@
 
 2FA Codes is a widget that generates Time-based one-time passwords used for 2-factor authentication. It is compatible with Google Authenticator, Authy and other similar applications.
 
+![image](https://user-images.githubusercontent.com/278908/221693899-c6fdb5c0-0280-4a85-8042-17beb81c88d2.png)
+
+
 2FA Codes supports generating up to 10 one-time codes. Each code can have from 6 to 10 digits.
 
 To add an MFA code, open Connect IQ app, find 2FA Codes application and open "Settings". 
@@ -10,6 +13,23 @@ You can enable any of 10 accounts. For each enabled account enter its name and a
 In the image below the parameters for one account are displayed on a darker background.
 
 <img src="https://user-images.githubusercontent.com/278908/221691921-16605436-cbce-49e8-a5eb-efe03f854c4a.png" width="414" height="864"/>
+
+### Supported Devices
+
+Most of the Garmin watches of the last 3-4 years are supported.
+
+If your watch supports live glances, you will see the last used code in the glances carousel
+
+![image](https://user-images.githubusercontent.com/278908/221693159-818fb791-fb30-442e-aac3-08de82fb97d1.png)
+
+Select the glance and full-size widget will open, you can change between the configured accounts with Up and Down keys, swipes on the screen or cycle through the accounts with Start/Stop key.
+
+If your watch supports glances, but not the live variation, you will see "2FA Codes", name only. Selecting it will open the same widget as described above.
+
+![image](https://user-images.githubusercontent.com/278908/221693626-ebad8fa7-9d32-4e42-aa62-ab49821b7e52.png)
+
+If your device doesn't support glances then you will get the main widget in the widget carousel. Up and down keys will not change the account, so you will need to use the Start/Stop key to cycle through the configured accounts.
+
 
 ### Configuring 2FA  
 
