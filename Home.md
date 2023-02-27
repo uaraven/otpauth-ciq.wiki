@@ -28,7 +28,7 @@ If your watch supports glances, but not the live variation, you will see "2FA Co
 
 ![image](https://user-images.githubusercontent.com/278908/221693626-ebad8fa7-9d32-4e42-aa62-ab49821b7e52.png)
 
-If your device doesn't support glances then you will get the main widget in the widget carousel. Up and down keys will not change the account, so you will need to use the Start/Stop key to cycle through the configured accounts.
+If your device doesn't support glances then you will get the main widget in the widget carousel. On such devices Up and down keys are used to switch between widgets, so you will need to use the Start/Stop key to cycle through the configured accounts.
 
 
 ### Configuring 2FA  
