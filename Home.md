@@ -14,7 +14,8 @@ You can choose between two different hash algorithms to use: either SHA-1 or SHA
 
 In the image below the parameters for one account are displayed on a darker background.
 
-<img src="https://user-images.githubusercontent.com/278908/221691921-16605436-cbce-49e8-a5eb-efe03f854c4a.png" width="414" height="864"/>
+
+<img src="https://user-images.githubusercontent.com/278908/227723807-ef2793e2-0ce3-4957-a74c-d0e62b87d237.png" width="414" height="864"/>
 
 ### Supported Devices
 
