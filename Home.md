@@ -8,7 +8,9 @@
 2FA Codes supports generating up to 10 one-time codes. Each code can have from 6 to 10 digits.
 
 To add an MFA code, open Connect IQ app, find 2FA Codes application and open "Settings". 
-You can enable any of 10 accounts. For each enabled account enter its name and a secret code. You can also change the number of digits in the generated code and the time during which the code is active. Most authentication services use 6 digits and 30 seconds.
+You can enable any of 10 accounts. For each enabled account enter its name and a secret code. You can change the number of digits in the generated code and the time during which the code is active. Most authentication services use 6 digits and 30 seconds.
+
+You can choose between two different hash algorithms to use: either SHA-1 or SHA-256. Default hash function is SHA-1. If you don't know what this is just leave it as is. 
 
 In the image below the parameters for one account are displayed on a darker background.
 
