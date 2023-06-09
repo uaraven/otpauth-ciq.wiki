@@ -38,5 +38,5 @@ If your device doesn't support glances then you will get the main widget in the 
 
 This section explains how to configure 2FA Codes for use with
 
-- [Google Account](google_authenticator)
-- [AWS](aws_auth)
+- [Google Account](https://github.com/uaraven/otpauth-ciq/wiki/Using-2FA-Code-for-Google-Account)
+- [AWS](https://github.com/uaraven/otpauth-ciq/wiki/Setting-up-MFA-for-AWS)
