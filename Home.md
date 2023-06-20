@@ -45,7 +45,7 @@ If your authenticator app allows exporting account information you might be able
 See [here](https://github.com/uaraven/otpauth-ciq/wiki/Export-MFA-Codes-from-Google-Authenticator) for an example of how to export the secrets from the Google Authenticator. 
 
 
-Following pages explain how to configure 2FA Codes for use with
+The following pages explain how to configure 2FA Codes for some providers
 
 - [Google Account](https://github.com/uaraven/otpauth-ciq/wiki/Using-2FA-Code-for-Google-Account)
 - [AWS](https://github.com/uaraven/otpauth-ciq/wiki/Setting-up-MFA-for-AWS)
