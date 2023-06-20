@@ -42,13 +42,10 @@ The easiest way to achieve this is to create a new secret code, update the code 
 
 If your authenticator app allows exporting account information you might be able to export the code and add it to the 2FA Codes. 
 
-See [here](Export MFA Code from Google Authenticator) for an example of how to export the secrets from the Google Authenticator. 
+See [here](https://github.com/uaraven/otpauth-ciq/wiki/Export-MFA-Codes-from-Google-Authenticator) for an example of how to export the secrets from the Google Authenticator. 
 
- 
 
-https://d184xau49wdnob.cloudfront.net/
-
-This section explains how to configure 2FA Codes for use with
+Following pages explain how to configure 2FA Codes for use with
 
 - [Google Account](https://github.com/uaraven/otpauth-ciq/wiki/Using-2FA-Code-for-Google-Account)
 - [AWS](https://github.com/uaraven/otpauth-ciq/wiki/Setting-up-MFA-for-AWS)
