@@ -6,7 +6,8 @@
   
 ![image](https://user-images.githubusercontent.com/278908/221390497-ce3d137f-518e-4018-8f8c-9a771eb71c2a.png)
 
-* Click "Show secret key" and copy the secret key that appears
+* Scan the QR code with your authenticator app. Even if you already have MFA configured for your AWS Account, you will need to update the code so that the authenticator app on your phone and 2FA Codes will be in sync. After you've updated the account in the authenticator app, 
+click "Show secret key" and copy the secret key that appears
 
 ![image](https://user-images.githubusercontent.com/278908/221390513-e53f0dd6-4f03-4455-ae07-efc20e9fe888.png)
 
