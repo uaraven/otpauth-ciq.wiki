@@ -26,5 +26,11 @@ Open https://d184xau49wdnob.cloudfront.net/ in your browser. Read carefully thro
 
 Accept the warning. Now click on the "Upload QR Code image" button, select the screenshot you saved in the previous step and upload it.
 
+You should see the list of the MFA accounts that you've exported from the Google Authenticator on the right.
+
+![image](https://github.com/uaraven/otpauth-ciq/assets/278908/05683f84-834e-4d4a-8772-bd815632eb06)
+
+Copy the Secret codes and use them in the 2FA Codes.
+
 
 
