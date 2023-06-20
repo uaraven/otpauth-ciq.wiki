@@ -2,7 +2,7 @@ Go to the Google account -> Security -> [Authenticator App](https://myaccount.go
 
 Add or change the authenticator app.  
 
-* When the QR code is displayed, click on "Can't scan it?"
+* When the QR code is displayed, first scan the QR code with your authenticator app. Even if you already have MFA configured for your Google Account, you will need to update the code so that the authenticator app on your phone and 2FA Codes will be in sync. After you've updated the account in the authenticator app, click on "Can't scan it?"
 
 ![image](https://user-images.githubusercontent.com/278908/221390355-e0bf6f70-a912-4cc9-aa12-4da6074b9ec7.png)
 
